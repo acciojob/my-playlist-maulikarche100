@@ -1,1 +1,87 @@
 /*  your css code here. If applicable */
+ body{
+	background-color:rgb(204, 204, 204);
+}
+
+
+.H1{
+	text-align: center;
+}
+.div1{
+	border: 2px solid black;
+	margin-left: 50px;
+	margin-right: 50px;
+	height:140px;
+	border-radius:10px;	
+	background-color: white;
+}
+
+.attribute{
+	list-style-type: none;
+	text-align:left;
+}
+.div2{
+	height:500px;
+	border: 2px solid black;
+	border-radius:5px;
+	margin-right:100px;
+	margin-left:100px;
+	background-color: white;
+	
+}
+.video{
+	width:400px;
+	border:1px solid black;
+	border-radius:3px;
+	margin-top:20px
+	
+}
+.h6{
+	text-align: left;
+	margin-left:40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
